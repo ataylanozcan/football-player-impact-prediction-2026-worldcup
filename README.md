@@ -1,6 +1,6 @@
 # Master Thesis Code Package: Online Data Version
 
-This version is designed to run without manually prepared CSV files. The default command downloads all required input data from online sources, creates model features, trains the prediction models, simulates the 2026 FIFA World Cup, and writes thesis-ready outputs.
+This model is designed to run by fetching several online sources and without manually prepared CSV files. The default command downloads all required input data from online sources, creates model features, trains the prediction models, simulates the 2026 FIFA World Cup, and writes outputs for thesis.
 
 ## Main command
 
