@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials and secrets
+.kaggle/
+kaggle.json
+access_token
+.env
+*.pem
+*.key
+
+# Downloaded raw data
+/data/raw/*.csv
+/data/raw/*.json
+/data/raw/*.zip
+/data/raw/*.parquet
+/data/raw/*.pkl
+!/data/raw/README.md
+!/data/raw/.gitkeep
+
+# External downloaded data
+/data/external/*
+!/data/external/.gitkeep
+
+# Processed data
+/data/processed/*.csv
+/data/processed/*.json
+/data/processed/*.parquet
+/data/processed/*.pkl
+!/data/processed/README.md
+!/data/processed/.gitkeep
+
+# Generated configuration from online sources
+/data/config/worldcup_2026_groups.csv
+/data/config/worldcup_2026_r32_slots.csv
+/data/config/worldcup_2026_knockout_edges.csv
+!/data/config/source_registry.csv
+!/data/config/README.md
+!/data/config/.gitkeep
+
+# Model artifacts
+/models/*.pkl
+/models/*.joblib
+/models/*.pickle
+!/models/README.md
+!/models/.gitkeep
+
+# Outputs
+/output/*.csv
+/output/*.json
+/output/*.png
+/output/*.jpg
+/output/*.jpeg
+/output/*.svg
+/output/*.pdf
+/output/*.md
+!/output/README.md
+!/output/.gitkeep
+
+# Local thesis result bundles
+thesis_final_outputs/
+thesis_final_outputs*.zip
+v9_validation_outputs*.zip
